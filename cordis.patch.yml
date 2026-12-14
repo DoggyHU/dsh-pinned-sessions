@@ -1,0 +1,8 @@
+# Mount dsh-pinned-sessions into a dsh profile.
+#
+# The Host half is a no-op row (the Client half is discovered from this
+# package's `dsh.client` declaration). One row id keeps the plugin addressable
+# from the profile's patch layer.
+- insert:
+    - id: pinned-sessions
+      name: 'dsh-pinned-sessions'

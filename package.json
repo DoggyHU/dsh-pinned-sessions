@@ -1,0 +1,30 @@
+{
+  "name": "dsh-pinned-sessions",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "侧边栏顶部的置顶区：把官方置顶的会话汇总成一栏，点击直达、可取消置顶/归档/复制 ID。只读官方状态，不自己维护置顶表。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [],
+      "external": []
+    }
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "license": "MIT"
+}
